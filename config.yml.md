@@ -1,3 +1,5 @@
+Path `/var/www/wikijs/config.yml`
+
 ```
 title: OurCanadianWiki
 host: 'https://wiki.ourcanadian.ca'
