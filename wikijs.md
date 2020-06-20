@@ -7,4 +7,4 @@ data               node_modules
 package.json       server
 ```
 
-[Github](https://github.com/Requarks/wiki)
+[Github link to source code](https://github.com/Requarks/wiki)
