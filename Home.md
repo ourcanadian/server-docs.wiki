@@ -6,9 +6,9 @@ bin
 boot  
 dev  
 etc  
-&nbsp;&nbsp;systemd  
-&nbsp;&nbsp;&nbsp;&nbsp;system  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[wikijs.service](https://github.com/ourcanadian/server/wiki/wikijs.service)  
+&nbsp;|&nbsp;systemd  
+&nbsp;|&nbsp;&nbsp;|&nbsp;system  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;[wikijs.service](https://github.com/ourcanadian/server/wiki/wikijs.service)  
 home  
 lib  
 lib64  
@@ -18,8 +18,8 @@ mnt
 opt  
 proc  
 root  
-&nbsp;&nbsp;gartersnakes  
-&nbsp;&nbsp;[wiki-replier](https://github.com/ourcanadian/wiki-replier)  
+&nbsp;|&nbsp;gartersnakes  
+&nbsp;|&nbsp;[wiki-replier](https://github.com/ourcanadian/wiki-replier)  
 run	
 sbin  
 srv  
@@ -27,5 +27,5 @@ sys
 tmp  
 usr  
 var
-&nbsp;&nbsp;www  
-&nbsp;&nbsp;&nbsp;&nbsp;[wikijs](https://github.com/ourcanadian/server/wiki/wikijs) 
+&nbsp;|&nbsp;www  
+&nbsp;|&nbsp;&nbsp;|&nbsp;[wikijs](https://github.com/ourcanadian/server/wiki/wikijs) 
