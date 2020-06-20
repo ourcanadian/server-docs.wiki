@@ -28,4 +28,12 @@ tmp
 usr  
 var  
 &nbsp;|&nbsp;www  
-&nbsp;|&nbsp;&nbsp;|&nbsp;[wikijs](https://github.com/ourcanadian/server/wiki/wikijs) 
+&nbsp;|&nbsp;&nbsp;|&nbsp;[wikijs](https://github.com/ourcanadian/server/wiki/wikijs)  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;LICENSE  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;assets  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;config.sample.yml  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;[config.yml](https://github.com/ourcanadian/server/wiki/config.yml)  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;data  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;node_modules  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;package.json  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;server  
