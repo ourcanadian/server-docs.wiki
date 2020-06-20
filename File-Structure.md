@@ -1,1 +1,0 @@
-aquota.group  aquota.user  bin	boot  dev  etc	home  lib  lib64  lost+found  media  mnt  opt  proc  root  run	sbin  srv  sys	tmp  usr  var
