@@ -26,6 +26,6 @@ srv
 sys	
 tmp  
 usr  
-var
+var  
 &nbsp;|&nbsp;www  
 &nbsp;|&nbsp;&nbsp;|&nbsp;[wikijs](https://github.com/ourcanadian/server/wiki/wikijs) 
