@@ -2,7 +2,7 @@ This is the file structure for our VPS
 
 aquota.group  
 aquota.user  
-bin	
+bin  
 boot  
 dev  
 etc  
@@ -20,10 +20,10 @@ proc
 root  
 &nbsp;|&nbsp;gartersnakes  
 &nbsp;|&nbsp;[wiki-replier](https://github.com/ourcanadian/wiki-replier)  
-run	
+run  
 sbin  
 srv  
-sys	
+sys  
 tmp  
 usr  
 var  
