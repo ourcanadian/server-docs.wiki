@@ -5,10 +5,10 @@ aquota.user
 bin	
 boot  
 dev  
-etc
-  systemd
-    system
-      [wikijs.service](https://github.com/ourcanadian/server/wiki/wikijs.service)
+etc  
+  systemd  
+    system  
+      [wikijs.service](https://github.com/ourcanadian/server/wiki/wikijs.service)  
 home  
 lib  
 lib64  
@@ -18,6 +18,8 @@ mnt
 opt  
 proc  
 root  
+  gartersnakes  
+  [wiki-replier](https://github.com/ourcanadian/wiki-replier)  
 run	
 sbin  
 srv  
@@ -25,3 +27,5 @@ sys
 tmp  
 usr  
 var
+  www  
+    [wikijs](https://github.com/ourcanadian/server/wiki/wikijs) 
