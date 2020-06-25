@@ -11,11 +11,11 @@ etc/
 &nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;[wikijs.service](https://github.com/ourcanadian/server/wiki/wikijs.service)  
 &nbsp;|&nbsp;nginx/  
 &nbsp;|&nbsp;&nbsp;|&nbsp;sites-available/  
-&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;default  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;[default](https://github.com/ourcanadian/server-docs/wiki/etc-nginx-sites_avaliable-default)  
 &nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;wiki.ourcanadian.ca.conf  
 &nbsp;|&nbsp;&nbsp;|&nbsp;conf2.d/  
 &nbsp;|&nbsp;&nbsp;|&nbsp;sites-enabled/  
-&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;[default](https://github.com/ourcanadian/server-docs/wiki/etc-nginx-sites_avaliable-default)  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;default  
 &nbsp;|&nbsp;&nbsp;|&nbsp;nginx.conf  
 &nbsp;|&nbsp;&nbsp;|&nbsp;snippets/  
 &nbsp;|&nbsp;&nbsp;|&nbsp;fastcgi.conf  
