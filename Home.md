@@ -57,3 +57,6 @@ var/
 &nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;node_modules/  
 &nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;package.json  
 &nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;server/  
+&nbsp;|&nbsp;spool/  
+&nbsp;|&nbsp;&nbsp;|&nbsp;cron/  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;crontabs  
