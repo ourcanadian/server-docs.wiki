@@ -30,5 +30,5 @@ Path `/var/spool/cron/crontabs...`
 00 07 * * 1 sudo python3.7 /root/buycan-weekly/main.py provinces
 00 07 * * 4 sudo python3.7 /root/buycan-weekly/main.py iso
 00 07 * * 5 sudo python3.7 /root/buycan-weekly/main.py mega_topic
-7,17,27,37,47,57 * * * * sudo python3.7 /root/buycan-tldr/src/main.py 
+7,17,27,37,47,57 * * * * sudo run-tldr 
 ```
