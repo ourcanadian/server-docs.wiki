@@ -37,7 +37,9 @@ opt/
 proc/  
 root/  
 &nbsp;|&nbsp;gartersnakes/  
-&nbsp;|&nbsp;[wiki-replier/](https://github.com/ourcanadian/wiki-replier)  
+&nbsp;|&nbsp;[buycan-wiki-link/](https://github.com/ourcanadian/buycan-wiki-link)  
+&nbsp;|&nbsp;[buycan-weekly/](https://github.com/ourcanadian/buycan-weekly)  
+&nbsp;|&nbsp;[buycan-tldr/](https://github.com/ourcanadian/buycan-tldr)  
 run/  
 sbin/  
 srv/  
