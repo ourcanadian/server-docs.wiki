@@ -59,4 +59,4 @@ var/
 &nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;server/  
 &nbsp;|&nbsp;spool/  
 &nbsp;|&nbsp;&nbsp;|&nbsp;cron/  
-&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;[crontabs](https://github.com/ourcanadian/server-docs/wiki/var-spool-cron-crontabs)  
+&nbsp;|&nbsp;&nbsp;|&nbsp;&nbsp;|&nbsp;[crontabs/](https://github.com/ourcanadian/server-docs/wiki/var-spool-cron-crontabs)  
